@@ -1,13 +1,13 @@
-env/
-target/
-node_modules/
 .DS_Store
 Notes.md
 
 venv/
 .env
 __pycache__/
-chroma_db/
+.pytest_cache/
+
+# The saved vector index contains document text -- never commit it.
+index/
 
 # Uploaded documents may be confidential (contracts, policies) -- never commit them.
 data/*
